@@ -15,7 +15,7 @@ uv will automatically install the necessary dependencies.
 ## Usage
 
 `size_analysis.py` takes a TIF image as input, identifies microtissues with
-the deep-learning model LACSS, filters candidates by size and eccentricity,
+the deep-learning model LACSS[0], filters candidates by size and eccentricity,
 gives the user an interactive GUI to filter out false-positives, and
 generates a CSV with the size of each identifies microtissue.
 
